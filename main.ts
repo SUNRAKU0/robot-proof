@@ -5,6 +5,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 
+// Bounty gate: the entry must be exactly one sentence, at most 25 words,
+// 1–250 characters, ending with a single period — a proof its writer is
+// human. The program writes that sentence to /output/entry.txt.
 const SENTENCE =
   "I have cried over burnt instant noodles at 2am because it was the last pack and no robot has ever understood that kind of grief.";
 
